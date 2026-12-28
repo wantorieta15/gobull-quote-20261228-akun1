@@ -19,9 +19,9 @@ https://x.com/wantorieta15/status/2137536095873364178
 
 A quote post of GoBull.ai's waitlist announcement
 (https://x.com/GoBull_AI/status/2133902438063390896), posted from the public
-account @wantorieta15 with its own 1600x900 picture attached — the same
-picture is kept in this repository as `gobull-50-gambar-quote.png`. The
-post's own text reads:
+account @wantorieta15 with its own 1600x900 picture attached, made by the
+agent for this bounty and handed to the account owner to post. The post's
+own text reads:
 
 > Your broker charges you to trade. @GoBull_AI pays you back up to 2% in
 > stock. 🐂 Stocks + crypto + prediction markets on one screen, smart money
